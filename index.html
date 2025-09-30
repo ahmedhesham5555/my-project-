@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            color: #16a34a !important;
+        }
+
+        .hero {
+            padding: 80px 0;
+        }
+
+        .hero h1 {
+            font-weight: bold;
+        }
+
+        .hero h1 span {
+            color: #16a34a;
+        }
+
+        .btn-green {
+            background-color: #16a34a;
+            color: #fff;
+            border: none;
+        }
+
+        .btn-green:hover {
+            background-color: #128f3d;
+            color: #fff;
+        }
+
+        .client-logos img {
+            max-height: 40px;
+            margin: 15px;
+            opacity: 0.7;
+        }
+
+        .feature-card {
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .stats {
+            background: #f9f9f9;
+            padding: 60px 0;
+        }
+
+        .stats h3 {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            padding: 40px 0;
+            margin-top: 40px;
+        }
+
+        .cta-section .btn {
+            background-color: #22c55e;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+
+        .cta-section .btn:hover {
+            background-color: #16a34a;
+        }
+    </style>
+
+</head>
+
+<body>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>src = "js/popper.min.js"</script>
+    <script>src = "js/jquery-3.5.1.min.js"</script>
+    <script>src = "js/bootstrap.js"</script>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-white shadow-sm fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-c" href="#">
+                <img src="photos/34.jpg" alt="Logo" width="160" height="50" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="#">Service</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="#">Feature</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="#">Product</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="#">Testimonial</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="#">FAQ</a></li>
+                </ul>
+                <a href="#" class="btn btn-outline-success me-2">Login</a>
+                <a href="#" class="btn btn-green">Sign up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1>Lessons and insights <br><span>from 8 years</span></h1>
+                    <p class="my-3">Where to grow your business as a photographer: site or social media?</p>
+                    <a href="#" class="btn btn-green">Register</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="photos/Untitled.jpg" class="img-fluid" alt="Hero Image" width="350" height="100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="text-center py-5">
+        <div class="container">
+            <h5 class="text">Our Clients</h5>
+            <p>We have been working with some Fortune 500+ clients</p>
+            <div class="d-flex flex-wrap justify-content-center client-logos">
+                <img src="photos/Untitled1.jpg" alt="Logo">
+                <img src="photos/Untitled2.jpg" alt="Logo">
+                <img src="photos/22.jpg" alt="Logo">
+                <img src="photos/23.jpg" alt="Logo">
+                <img src="photos/24.jpg" alt="Logo">
+                <img src="photos/25.jpg" alt="Logo">
+                <img src="photos/22.jpg" alt="Logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h3 class="mb-4">Manage your entire community in a single system</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <img src="photos/7.jpg" alt="Logo" width="35" height="35">
+                        <h5>Membership Organisations</h5>
+                        <p>Our membership management software provides full automation of membership renewals and
+                            payments.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <img src="photos/9.jpg" alt="Logo" width="35" height="35">
+                        <h5>National Associations</h5>
+                        <p>Our membership management software provides full automation of membership renewals and
+                            payments.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <img src="photos/10.jpg" alt="Logo" width="35" height="35">
+                        <h5>clubs And Groups </h5>
+                        <p>Our membership management software provides full automation of membership renewals
+                            and payments.</p>
+                        </nav>
+                    </div>
+                </div>
+                <section class="py-5">
+                    <div class="container">
+                        <div class="row align-items-center">
+
+
+                            <div class="col-md-6 text-center">
+                                <img src="photos/11.jpg" alt="Illustration" class="img-fluid" width="350" height="100">
+                            </div>
+
+
+                            <div class="col-md-6">
+                                <h2 class="fw-bold">The unseen of spending three years at Pixelgrade</h2>
+                                <p class="text-muted">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo
+                                    ipsum.
+                                    Sed accumsan quam vitae est varius fringilla. Pellentesque placerat
+                                    vestibulum lorem sed porta.
+                                    Nullam mattis tristique iaculis.
+                                </p>
+                                <a href="#" class="btn btn-success">Learn More</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <section class="py-5">
+                        <div class="container">
+                            <div class="row align-items-center">
+
+
+                                <div class="col-md-5 mb-4 mb-md-0">
+                                    <h2 class="fw-bold">
+                                        Helping a local <span class="text-success">business reinvent itself</span>
+                                    </h2>
+                                    <p class="text-muted">We reached here with our hard work and dedication</p>
+                                </div>
+
+
+                                <div class="col-md-7">
+                                    <div class="row g-4">
+
+                                        <div class="col-6 d-flex align-items-start">
+                                            <i class="fa fa-users stat-icon me-3"></i>
+                                            <div>
+                                                <div class="stat-number">2,245,341</div>
+                                                <small class="text-muted">Members</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6 d-flex align-items-start">
+                                            <i class="fa fa-sitemap stat-icon me-3"></i>
+                                            <div>
+                                                <div class="stat-number">46,328</div>
+                                                <small class="text-muted">Clubs</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6 d-flex align-items-start">
+                                            <i class="fa fa-calendar-check stat-icon me-3"></i>
+                                            <div>
+                                                <div class="stat-number">828,867</div>
+                                                <small class="text-muted">Event Bookings</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6 d-flex align-items-start">
+                                            <i class="fa fa-wallet stat-icon me-3"></i>
+                                            <div>
+                                                <div class="stat-number">1,926,436</div>
+                                                <small class="text-muted">Payments</small>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+                    <section class="py-5">
+                        <div class="container">
+                            <div class="row align-items-center">
+
+
+                                <div class="col-md-6 text-center">
+                                    <img src="photos/17.jpg" alt="Illustration" class="img-fluid" width="350"
+                                        height="100">
+                                </div>
+
+
+                                <div class="col-md-6">
+                                    <h2 class="fw-bold">How to design your site footer like we did</h2>
+                                    <p class="text-muted">
+                                        Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec
+                                        tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna.
+                                        Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst.
+                                        Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod augue
+                                        vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla
+                                        commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac,
+                                        hendrerit venenatis libero. Donec consectetur faucibus ipsum id gravida
+                                    </p>
+                                    <a href="#" class="btn btn-success">Learn More</a>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="container my-5">
+                            <div class="row align-items-center">
+
+                                <div class="col-md-3 text-center">
+                                    <div class="card shadow-sm border-0 p-3">
+                                        <img src="photos/18.jpg" class="img-fluid" alt="logo">
+                                    </div>
+                                </div>
+
+
+                                <div class="col-md-9">
+                                    <p class="text-muted">
+                                        Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui,
+                                        vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero
+                                        ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit
+                                        elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit.
+                                        Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales.
+                                        Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti.
+                                        Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque
+                                        vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id
+                                        sem dignissim finibus ac sit amet magna.
+                                    </p>
+                                    <h6 class="text-success fw-bold mb-0">Tim Smith</h6>
+                                    <p class="text-muted">British Dragon Boat Racing Association</p>
+
+                                    <!--  logos -->
+                                    <div class="d-flex flex-wrap justify-content-center client-logos">
+                                        <img src="photos/Untitled1.jpg" alt="Logo">
+                                        <img src="photos/Untitled2.jpg" alt="Logo">
+                                        <img src="photos/22.jpg" alt="Logo">
+                                        <img src="photos/23.jpg" alt="Logo">
+                                        <img src="photos/24.jpg" alt="Logo">
+                                        <img src="photos/25.jpg" alt="Logo">
+                                        <img src="photos/22.jpg" alt="Logo">
+                                    </div>
+                                    <a href="#" class="text-success fw-bold ms-auto">Meet all customers →</a>
+                                </div>
+                            </div>
+                        </div>
+            </div>
+
+            <div class="container my-5 text-center">
+                <h2 class="fw-bold">Caring is the new marketing</h2>
+                <p class="text-muted mb-5">
+                    The Nexeent blog is the best place to read about the latest membership insights, trends and more.
+                    See who's joining the community, read about how our community are increasing their membership income
+                    and lots more.
+                </p>
+
+                <!-- cardes -->
+                <div class="row g-4">
+                    <!-- carde 1 -->
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="photos/26.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text fw-semibold">
+                                    Creating Streamlined Safeguarding Processes with OneRen
+                                </p>
+                                <a href="#" class="text-success fw-bold text-decoration-none">
+                                    Readmore →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- card 2-->
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="photos/27.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text fw-semibold">
+                                    What are your safeguarding responsibilities and how can you manage them?
+                                </p>
+                                <a href="#" class="text-success fw-bold text-decoration-none">
+                                    Readmore →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- carde 3 -->
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="photos/28.jpg" class="card-img-top" alt="...">
+                            <div class="card-body position-absolute bg-white shadow-sm rounded p-3 w-75">
+                                <p class="card-text fw-semibold">
+                                    Revamping the Membership Model with Triathlon Australia
+                                </p>
+                                <a href="#" class="text-success fw-bold text-decoration-none">
+                                    Readmore →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+</body>
+<section class="cta-section">
+    <div class="container">
+        <h2>Pellentesque suscipit fringilla libero eu.</h2>
+        <a href="#" class="btn">Get a Demo <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <!-- Logo & Info -->
+            <div class="col-md-3 mb-4">
+                <h4 class="text-white fw-bold">Nexcent</h4>
+                <p class="small">Copyright © 2020 Nexcent ltd.<br>All rights reserved</p>
+                <div class="social-icons mt-3">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Company Links -->
+            <div class="col-md-3 mb-4">
+                <h5>Company</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                </ul>
+            </div>
+
+            <!-- Support Links -->
+            <div class="col-md-3 mb-4">
+                <h5>Support</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Help center</a></li>
+                    <li><a href="#">Terms of service</a></li>
+                    <li><a href="#">Legal</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                    <li><a href="#">Status</a></li>
+                </ul>
+            </div>
+
+            <!-- Subscribe -->
+            <div class="col-md-3 mb-4">
+                <h5>Stay up to date</h5>
+                <div class="subscribe-input d-flex">
+                    <input type="email" placeholder="Your email address">
+                    <button><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+</html>
